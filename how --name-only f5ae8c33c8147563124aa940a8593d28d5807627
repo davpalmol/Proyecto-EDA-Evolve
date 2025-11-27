@@ -1,0 +1,38 @@
+[33mcommit f5ae8c33c8147563124aa940a8593d28d5807627[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: usuario <davpalmol@alu.edu.gva.es>
+Date:   Thu Nov 27 19:13:10 2025 +0100
+
+    Quitar dataset grande del repositorio
+
+ .gitignore | 1 [32m+[m
+ 1 file changed, 1 insertion(+)
+
+[33mcommit bf83c0b201e5c7293ea205b05b16142741df9b5b[m
+Author: usuario <davpalmol@alu.edu.gva.es>
+Date:   Thu Nov 27 19:10:53 2025 +0100
+
+    Agregar instrucciones dataset README
+
+ README.md | 5 [32m++++[m[31m-[m
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+
+[33mcommit cac6c87624203fd11d51bb117965f1574957caff[m
+Author: usuario <davpalmol@alu.edu.gva.es>
+Date:   Thu Nov 27 19:07:02 2025 +0100
+
+    Ignorar dataset grande
+
+ data/vehicles.csv | Bin [31m1447955215[m -> [32m0[m bytes
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+[33mcommit a5d41cd768d87db45d11f6e8a413b90f85e3b98e[m
+Author: usuario <davpalmol@alu.edu.gva.es>
+Date:   Thu Nov 27 18:54:49 2025 +0100
+
+    Proyecto finalizado
+
+ README.md           |   43 [32m++[m
+ data/vehicles.csv   |  Bin [31m0[m -> [32m1447955215[m bytes
+ notebooks/eda.ipynb | 1493 [32m+++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ requirements.txt    |    5 [32m+[m
+ 4 files changed, 1541 insertions(+)
